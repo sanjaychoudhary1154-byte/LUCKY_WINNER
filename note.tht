@@ -1,0 +1,65 @@
+= value assign karna 
+imp note - ye hamesha RHS jo value hai usko LHS mai store karega always
+We can't crate a variable with same name in global scope 
+
+
+=  sai phle LHS me hamesha variable hi hona chahiye  or RHS me always expretion hi hona chahiye
+
+
+opretors -  mai sare opretor piority ways kam karte hai
+
+
+
+
+Javascript topic we covered -
+History of programing 
+Machine 
+Translator
+High level, mid level & low level language 
+Scripting language 
+Interpreter & compilers 
+Javascript 
+Javascript history 
+Keywords 
+Syntax 
+Instructions 
+Comments 
+Variables
+Data types 
+A- uniary
+B - binary 
+C - trinary 
+Let 
+Const 
+Var 
+Variables decleration & variable initialisation
+
+
+
+
+
+
+----> data types
+there are two types of data types 
+1...primitive as if 
+
+ 1. string, 
+ 2. number, 
+ 3. null,
+ 4. bigint,
+ 5. bool,
+ 6. symbol,
+ 7. undefined
+
+2...non primitive(reference) 
+   as if 1 arrays
+         2 functions 
+         3 objects
+
+--> variables rules
+variables baanane se pahle symbol numbers use nahi kar sakte only "_" and  "$" ye symbol kam karte hai
+
+
+logikal opretor---->>>>>  agr hamne kisi logical opretor ko print karaya to bo hamesha truth or falsly  value me hi dega
+
+
